@@ -1,0 +1,12 @@
+* 56c1028 (HEAD -> master, origin/master, origin/feature-search-books, feature-search-books) Implement book search
+* ffe16a3 Add starter code
+* a688e41 Add starter code 
+Merge беше fast-forward затоа што master немаше нови промени, па Git едноставно ја помести референцата напред
+* eeb2b7a (HEAD -> master, feature-genre-report) Restore full Java code
+* 56c1028 (origin/master, origin/feature-search-books, feature-search-books, feature-borrow-book) Implement book search
+* ffe16a3 Add starter code
+* a688e41 Add starter code
+Merge на feature-borrow-book беше Already up to date затоа што master веќе ги имаше тие промени.
+Merge на feature-genre-report беше fast-forward затоа што master немаше нови промени.
+Mirzana Besimi
+Mirzana.besimi@students.finki.ukim.mk
